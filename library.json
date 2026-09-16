@@ -1,0 +1,42 @@
+{
+
+  "name": "WLED Usermod Cloxel",
+
+  "version": "1.0.0",
+
+  "description": "Clock overlay usermod for an 8x32 WLED matrix",
+
+  "keywords": [
+
+    "wled",
+
+    "usermod",
+
+    "clock",
+
+    "matrix",
+
+    "cloxel"
+
+  ],
+
+  "frameworks": [
+
+    "arduino"
+
+  ],
+
+  "platforms": [
+
+    "espressif32"
+
+  ],
+
+  "build": {
+
+    "libArchive": false
+
+  }
+
+}
+ 

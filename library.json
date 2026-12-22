@@ -28,7 +28,8 @@
 
   "platforms": [
 
-    "espressif32"
+    "espressif32",
+    "espressif8266"
 
   ],
 

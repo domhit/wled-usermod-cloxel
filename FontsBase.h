@@ -1,8 +1,6 @@
 #pragma once
 #include <cstdint>
 
-#define PROGMEM
-
 /// Font data stored PER GLYPH
 typedef struct {
   uint16_t bitmapOffset; ///< Pointer into GFXfont->bitmap

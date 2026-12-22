@@ -303,7 +303,7 @@ class ClockOverlay : public Usermod
      */
     void addToConfig(JsonObject& root)
     {
-      JsonObject top = root.createNestedObject(F(_txtName));
+      JsonObject top = root.createNestedObject(_txtName);
 
       top[F("Active")] = configEnabled;
       top[F("Segment Id")] = configSegmentId;
@@ -347,7 +347,7 @@ class ClockOverlay : public Usermod
      */
     bool readFromConfig(JsonObject& root)
     {
-      JsonObject top = root[F(_txtName)];
+      JsonObject top = root[_txtName];
 
       bool configComplete = !top.isNull();
 

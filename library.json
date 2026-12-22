@@ -2,7 +2,7 @@
 
   "name": "wled-usermod-cloxel",
 
-  "version": "1.0.0",
+  "version": "1.0.1",
 
   "description": "Clock overlay usermod for an 8x32 WLED matrix",
 

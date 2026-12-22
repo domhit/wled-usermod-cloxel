@@ -25,7 +25,36 @@ Notes for configuring the 32x8 LED matrix:
 
 All parameters are runtime configurable.
 
+## Building WLED with CLOXEL
 
+Tested with:
+- WLED v16.0.1
+- ESP8266 ESP-12F (4 MB Flash, 160 MHz)
+- ESP32 (esp32dev)
+
+### Installation
+
+1. Clone WLED and check out the tested version:
+
+   git clone https://github.com/wled/WLED.git
+   cd WLED
+   git checkout v16.0.1
+
+2. Clone the CLOXEL usermod:
+
+   git clone https://github.com/domhit/wled-usermod-cloxel.git usermods/clock_overlay
+
+3. Copy the PlatformIO configuration into the WLED root directory:
+
+   cp usermods/clock_overlay/platformio_override.ini .
+
+4. Build the firmware:
+
+   ESP8266:
+   pio run -e cloxel_esp8266
+
+   ESP32:
+   pio run -e cloxel_esp32
 
 ## Release notes
 
